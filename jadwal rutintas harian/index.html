@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Rutinitas Harian</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fa-solid fa-calendar-day"></i> Rutinitasku</h1>
+            <p>Kelola jadwal harianmu dari bangun hingga tidur.</p>
+        </header>
+
+        <section class="form-section">
+            <form id="routine-form">
+                <input type="hidden" id="task-id">
+                <div class="input-group">
+                    <label for="time">Waktu</label>
+                    <input type="time" id="time" required>
+                </div>
+                <div class="input-group">
+                    <label for="activity">Aktivitas</label>
+                    <input type="text" id="activity" placeholder="Contoh: Bangun & Sholat Subuh" required autocomplete="off">
+                </div>
+                <button type="submit" id="submit-btn"><i class="fa-solid fa-plus"></i> Tambah</button>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <h2>Jadwal Hari Ini</h2>
+            <div id="routine-list" class="routine-list">
+                </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
